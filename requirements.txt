@@ -1,0 +1,6 @@
+fastapi
+httpx
+langgraph
+oci-genai-auth
+openai
+uvicorn[standard]
